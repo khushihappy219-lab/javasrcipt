@@ -5,6 +5,10 @@ let formvalidate=()=>{
         errname.innerHTML="please enter your name"
     return false
     }
+    else if(name=""){
+        errnum.innerHTML="please enter your name"
+        return false
+    }
     let number= document.querySelector("#num").value
     let errnum=document.querySelector("errname")
     if(number==""){
@@ -21,17 +25,33 @@ let formvalidate=()=>{
         errname.innerHTML="please enter your email"
     return false
     }
+    else if(email=""){
+        errnum.innerHTML="please enter your email"
+        return false
+    }
     let password= document.querySelector("#password").value
     let errpass=document.querySelector("errpass")
     if(name==""){
         errname.innerHTML="please enter your password"
     return false
     }
-    let course= document.querySelector("course").value
-    let errcourse=document.querySelector("errcourse")
-    if(course==""){
-        errname.innerHTML="please enter your coursename"
+    else if(password=""){
+        errnum.innerHTML="please enter your password"
+        return false
+    }
+    else if(password=""){
+        errnum.innerHTML="please enter your password"
+        return false
+    }
+    let confirmpass= document.querySelector("confirmpass").value
+    let errconfirmpass=document.querySelector("errcomfirmpass")
+    if(course===""){
+        errname.innerHTML="please enter your confirmed password"
     return false
+    }
+    else if(number===!""){
+        errnum.innerHTML="password is not matched"
+        return false
     }
 
 }
